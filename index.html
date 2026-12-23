@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oficjalna strona SwarmMC — doładuj portfel i graj!">
+  <title>SwarmMC — Sklep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span><span>SWARM<span class="accent">MC</span></span></a>
+    <nav><a href="#start">Start</a><a href="#doladuj">Doładuj portfel</a><a href="#jak">Jak to działa?</a></nav>
+    <a class="discord" href="#" id="discordLink">Discord <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div class="pill"><span class="dot"></span> OFICJALNY SKLEP SERWERA</div>
+      <h1>Witaj w świecie<br><span class="gradient">SwarmMC</span></h1>
+      <p class="lead">Doładuj swój portfel i wykorzystaj środki na serwerze. Szybko, wygodnie i bez zbędnych kroków.</p>
+      <div class="hero-actions"><a class="primary" href="#doladuj">Doładuj konto <span>→</span></a><div class="server-ip"><span class="online-dot"></span><span>IP: <b id="serverIp">play.swarmmc.pl</b></span><button id="copyIp" aria-label="Kopiuj IP">Kopiuj</button></div></div>
+      <div class="hero-note">Dla Java Edition • Sprawdź poprawność nicku przed doładowaniem</div>
+    </section>
+
+    <section class="wallet-section" id="doladuj">
+      <div class="section-heading"><div><div class="eyebrow">PORTFEL GRACZA</div><h2>Doładuj <span class="gradient">konto</span></h2></div><p>Wybierz kwotę, wpisz nick i przejdź do płatności.</p></div>
+      <div class="shop-layout">
+        <div class="panel form-panel">
+          <label for="nickname">Nick Minecraft</label>
+          <div class="input-wrap"><span class="input-icon">♙</span><input id="nickname" maxlength="16" placeholder="TwójNick" autocomplete="off"></div>
+          <div class="label-row"><label>Wybierz kwotę doładowania</label><span class="hint">PLN</span></div>
+          <div class="amount-grid" id="amounts">
+            <button class="amount active" data-value="10"><b>10 zł</b><small>10 punktów</small></button>
+            <button class="amount" data-value="20"><b>20 zł</b><small>20 punktów</small></button>
+            <button class="amount" data-value="30"><b>30 zł</b><small>30 punktów</small></button>
+            <button class="amount" data-value="50"><b>50 zł</b><small>50 punktów</small></button>
+            <button class="amount" data-value="100"><b>100 zł</b><small>100 punktów</small></button>
+            <button class="amount" data-value="200"><b>200 zł</b><small>200 punktów</small></button>
+          </div>
+          <div class="custom-row"><label for="customAmount">Inna kwota</label><div class="custom-input"><input id="customAmount" type="number" min="1" max="500" placeholder="Wpisz kwotę"><span>zł</span></div></div>
+          <div class="summary"><span>Do zapłaty</span><strong id="total">10,00 zł</strong></div>
+          <button class="checkout" id="checkout">Przejdź do płatności <span>→</span></button>
+          <p class="disclaimer">To jest wersja demonstracyjna. Płatności nie są jeszcze aktywne.</p>
+        </div>
+        <aside class="info-panel">
+          <div class="wallet-icon">◈</div><div class="eyebrow">TWOJE ŚRODKI</div><h3>Jeden portfel.<br>Więcej możliwości.</h3>
+          <p>Doładowane środki możesz przeznaczyć na ofertę dostępną w sklepie SwarmMC.</p>
+          <div class="info-line"><span>✦</span> Doładuj wybraną kwotę</div>
+          <div class="info-line"><span>✦</span> Użyj tego samego nicku co w grze</div>
+          <div class="info-line"><span>✦</span> Odbierz środki na serwerze</div>
+          <div class="secure"><span>▣</span><div><b>Bezpieczne doładowanie</b><small>Po podłączeniu operatora płatności</small></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="how" id="jak"><div class="eyebrow">TO PROSTE</div><h2>Jak to działa?</h2><div class="steps">
+      <article><span>01</span><h3>Wpisz nick</h3><p>Podaj dokładny nick z Minecrafta.</p></article>
+      <article><span>02</span><h3>Wybierz kwotę</h3><p>Zdecyduj, ile środków chcesz dodać do portfela.</p></article>
+      <article><span>03</span><h3>Odbierz środki</h3><p>Po potwierdzeniu płatności saldo zostanie przypisane do konta.</p></article>
+    </div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span><span>SWARM<span class="accent">MC</span></span></a><span>© 2026 SwarmMC. Wszelkie prawa zastrzeżone.</span><span>Strona demonstracyjna</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
